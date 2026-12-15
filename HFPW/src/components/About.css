@@ -9,6 +9,11 @@
   justify-content: center;
   border: 1px solid grey;
   color: gray;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+  border-radius: 10px;
+}
+.about-content:hover {
+  transform: translateY(-2px);
 }
 
 .profile-pic-wrapper {
@@ -45,8 +50,12 @@
   border-bottom: 1px solid blue;
   margin-top: 15px;
   border-bottom: 1px solid #ddd;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+  border-radius: 10px;
 }
-
+.info-section:hover {
+  box-shadow: 0 2px 0 3px rgba(79, 70, 229, 0.12);
+}
 .info-section h2 {
   margin-bottom: 12px;
 }

@@ -5,14 +5,18 @@
   margin: 20px 10px 30px;
 }
 
+/* Skills Container */
 .skills-container {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   padding: 10px;
 }
 
+/* Skill Cards */
 .skill-card {
+  flex: 1 1 calc(50% - 20px);
+  box-sizing: border-box;
   padding: 20px;
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -34,20 +38,21 @@
   margin-bottom: 15px;
 }
 
+/* Skill List */
 .skill-list {
   display: flex;
   flex-wrap: wrap;
-
   gap: 10px;
 }
 
 .skill-list span {
   padding: 7px 13px;
-  border: 1px solid #aaa;
+  border: 1px solid wheat;
   border-radius: 20px;
   font-size: 14px;
 }
 
+/* Learning Journey */
 .learning-journey {
   margin: 30px 10px;
   padding: 20px;
@@ -63,9 +68,10 @@
   margin-bottom: 15px;
 }
 
+/* Responsive Design */
 @media (max-width: 650px) {
-  .skills-container {
-    grid-template-columns: 1fr;
+  .skill-card {
+    flex-basis: 100%;
   }
 
   .skills-intro {

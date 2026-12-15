@@ -51,7 +51,7 @@ function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub <span>↗</span>
+                  GitHub
                 </a>
               )}
 
@@ -61,7 +61,7 @@ function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Live Demo <span>↗</span>
+                  Live Demo
                 </a>
               )}
             </div>

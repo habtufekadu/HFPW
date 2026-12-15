@@ -1,5 +1,7 @@
 import { useState } from "react";
 
+import "./Contact.css";
+
 function Contact() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -7,51 +9,114 @@ function Contact() {
   const [sent, setSent] = useState(false);
 
   function handleSubmit(e) {
-    // ✅ MUST be the first line:
-    // this stops the browser from doing a native form submit,
-    // which would reload the page and change the URL.
     e.preventDefault();
 
-    // Version 1: just show a message (no backend yet).
-    // Version 2: this is where you will fetch() data to PHP.
+    // Demo only: this does not send an actual email yet.
     setSent(true);
+
     setName("");
     setEmail("");
     setMessage("");
   }
 
   return (
-    <section id="contact" className="section">
-      <h2>Contact Me</h2>
+    <section id="contact" className="section contact-section">
+      <div className="contact-heading">
+        <h2>Let's Connect</h2>
+        <p>
+          Have an idea, a question, or something interesting to discuss? Feel
+          free to reach out. I'm always open to learning, sharing ideas, and
+          connecting with people.
+        </p>
+      </div>
 
-      <form onSubmit={handleSubmit} className="contact-form">
-        <label>Name</label>
-        <input
-          type="text"
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          required
-        />
+      <div className="contact-container">
+        {/* Contact Information */}
+        <div className="contact-info">
+          <h3>Get in Touch</h3>
+          <p>
+            You can find me through these platforms or send me a message
+            directly.
+          </p>
 
-        <label>Email</label>
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
+          <div className="contact-detail">
+            <span className="contact-icon">✉</span>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:habtufekadu4@gmail.com">habtufekadu4@gmail.com</a>
+            </div>
+          </div>
 
-        <label>Message</label>
-        <textarea
-          value={message}
-          onChange={(e) => setMessage(e.target.value)}
-          required
-        />
+          <div className="contact-detail">
+            <span className="contact-icon">⌘</span>
+            <div>
+              <h4>GitHub</h4>
+              <a
+                href="https://github.com/habtufekadu"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/habtufekadu
+              </a>
+            </div>
+          </div>
 
-        <button type="submit">Send</button>
-      </form>
+          <div className="contact-detail">
+            <span className="contact-icon">⌖</span>
+            <div>
+              <h4>Location</h4>
+              <p>Bahir Dar, Ethiopia</p>
+            </div>
+          </div>
+        </div>
 
-      {sent && <p className="success">Thanks! Your message was received.</p>}
+        {/* Contact Form */}
+        <div className="contact-form-container">
+          <h3>Send Me a Message</h3>
+
+          <form onSubmit={handleSubmit} className="contact-form">
+            <label htmlFor="contact-name">Your Name</label>
+            <input
+              id="contact-name"
+              type="text"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="Enter your name"
+              required
+            />
+
+            <label htmlFor="contact-email">Your Email</label>
+            <input
+              id="contact-email"
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="Enter your email"
+              required
+            />
+
+            <label htmlFor="contact-message">Your Message</label>
+            <textarea
+              id="contact-message"
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+              placeholder="Write your message..."
+              rows="5"
+              required
+            />
+
+            <button type="submit">Send Message →</button>
+          </form>
+
+          {sent && (
+            <p className="success">
+              This is currently a demo form. Email sending has not been
+              connected yet. after we have learned about php, we will connect
+              the form to send emails. Thank you for your patience.
+            </p>
+          )}
+        </div>
+      </div>
     </section>
   );
 }

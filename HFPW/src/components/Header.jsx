@@ -31,7 +31,7 @@ function Header({ active }) {
 
   return (
     <header className={`header ${hidden ? "header-hidden" : ""}`}>
-      <h1>Habtamu fekadu</h1>
+      <h1>Habtamu Fekadu</h1>
       <nav>
         <a href="#about" className={active === "about" ? "active" : ""}>
           About
