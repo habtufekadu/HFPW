@@ -1,15 +1,13 @@
+import imag from "../../public/Profile.jpg";
+import "./About.css";
 function About() {
   return (
     <section id="about" className="section">
-      <h2 style={{ padding: "10px" }}>About Me</h2>
+      <h1 style={{ padding: "10px" }}>About Me</h1>
 
       <div className="about-content">
         <div className="profile-pic-wrapper">
-          <img
-            src="/profile.jpg"
-            alt="My profile picture"
-            className="profile-pic"
-          />
+          <img src={imag} alt="My profile picture" className="profile-pic" />
         </div>
 
         <div className="about-text">
@@ -38,7 +36,12 @@ function About() {
       <h1>Favourite Things</h1>
       <dl className="favourites">
         <dt>Favourite book</dt>
-        <dd>Atomic Habits</dd>
+        <dd>
+          Atomic Habits{" "}
+          <a href="#" style={{ color: "blue" }}>
+            Get Atomic Habits
+          </a>
+        </dd>
 
         <dt>Favourite hobby</dt>
         <dd>Discovering new things</dd>
@@ -46,6 +49,15 @@ function About() {
         <dt>Favourite tech tools</dt>
         <dd>GitHub</dd>
         <dd>Git</dd>
+        <dd>nodejs</dd>
+      </dl>
+      <h1>My day to Day Actions</h1>
+      <dl className="favourites">
+        <dd>
+          Always trying to achieve one new thing. this acheievement maybe
+          knowing new thing or succeding one project or solving some problem in
+          this days.
+        </dd>
       </dl>
     </section>
   );

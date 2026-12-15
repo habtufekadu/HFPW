@@ -1,0 +1,36 @@
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  color: blue;
+  flex-wrap: wrap;
+  font-size: 20px;
+  border-bottom: 1px solid blue;
+  border-left: 1px solid blue;
+  place-items: center;
+  margin: auto;
+}
+.profile-pic-wrapper {
+  flex-shrink: 0;
+}
+
+.profile-pic {
+  width: 300px;
+  height: 360px;
+  border-radius: 5px;
+  object-fit: cover;
+  border: 1px solid gray;
+  /* background: #ddd; */
+  display: block;
+  margin: auto;
+}
+/* ---------- About + profile picture (big rectangle, text to the right) ---------- */
+
+.about-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.about-text p {
+  margin-bottom: 10px;
+}

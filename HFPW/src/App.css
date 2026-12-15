@@ -75,38 +75,6 @@ main {
   font-size: 1.1rem;
 }
 
-/* ---------- About + profile picture (big rectangle, text to the right) ---------- */
-
-.about-content {
-  display: flex;
-  align-items: flex-start;
-  gap: 30px;
-  flex-wrap: wrap;
-}
-
-.profile-pic-wrapper {
-  flex-shrink: 0;
-}
-
-.profile-pic {
-  width: 300px;
-  height: 360px;
-  border-radius: 10px;
-  object-fit: cover;
-  border: 4px solid #3498db;
-  background: #ddd;
-  display: block;
-}
-
-.about-text {
-  flex: 1;
-  min-width: 260px;
-}
-
-.about-text p {
-  margin-bottom: 10px;
-}
-
 /* ---------- Favourites (definition list) ---------- */
 
 .favourites {
@@ -126,12 +94,19 @@ main {
 }
 
 /* ---------- Skills ---------- */
-
-#skills ul {
+#skills h3 {
+  /* margin: auto; */
+  padding: 0;
+  margin: 5px;
+}
+#skills {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
+
   gap: 10px;
+  /* border: 1px red solid; */
+  height: 1000px;
 }
 
 #skills li {
@@ -144,16 +119,18 @@ main {
 /* ---------- Projects ---------- */
 
 .projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 15px;
+  display: flex;
+  justify-content: space-around;
+  max-width: 800px;
+  margin: auto;
+  height: 1000px;
 }
 
 .project-card {
-  border: 1px solid #ddd;
+  /* border: 1px solid #ddd;
   padding: 15px;
   border-radius: 6px;
-  background: #fafafa;
+  background: #fafafa; */
 }
 
 /* ---------- Contact ---------- */
@@ -162,6 +139,7 @@ main {
   display: flex;
   flex-direction: column;
   max-width: 400px;
+  height: 1000px;
   margin: auto;
 }
 
@@ -209,4 +187,9 @@ main {
   color: white;
   text-align: center;
   padding: 15px;
+}
+.profP {
+  display: flex;
+  justify-content: space-around;
+  place-content: center;
 }
