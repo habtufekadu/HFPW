@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useLayoutEffect, useEffect, useState } from "react";
 import Header from "./components/Header";
 import About from "./components/About";
 import Skills from "./components/Skills";
@@ -17,7 +17,7 @@ function getSectionFromHash() {
 function App() {
   const [section, setSection] = useState(getSectionFromHash());
 
-  // When the URL hash changes (nav link clicked), update the visible section
+  // Listen for URL hash changes (when a nav link is clicked)
   useEffect(() => {
     function handleHashChange() {
       setSection(getSectionFromHash());
@@ -26,19 +26,19 @@ function App() {
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
 
-  // Go back to the top whenever a new section is shown
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+  // Jump to the top instantly when the section changes (no animation)
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, [section]);
 
   return (
     <div className="app">
       <Header active={section} />
-      <main>
+      <main className="main">
         {section === "about" && <About />}
         {section === "skills" && <Skills />}
         {section === "projects" && <Projects />}
-        {section === "contact" && <Contact className="contact" />}
+        {section === "contact" && <Contact />}
       </main>
       <Footer />
     </div>

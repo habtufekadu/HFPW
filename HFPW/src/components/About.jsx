@@ -1,7 +1,7 @@
 function About() {
   return (
     <section id="about" className="section">
-      <h2>About Me</h2>
+      <h2 style={{ padding: "10px" }}>About Me</h2>
 
       <div className="about-content">
         <div className="profile-pic-wrapper">
@@ -14,8 +14,10 @@ function About() {
 
         <div className="about-text">
           <p>
-            Hello! I am a web development student. I like building websites with
-            React and I am learning new things every day.
+            selam selam! I am a software engineering student. I like building
+            websites with React and I am learning new things every day. I have a
+            big dream of becoming a full stack developer and I am working hard
+            to achieve it.
           </p>
           <p>
             This website is my personal portfolio for our web course assignment.
@@ -23,18 +25,28 @@ function About() {
         </div>
       </div>
 
-      <h3>Education</h3>
-      <p>
-        I am currently a 3rd year Software Engineering student at Bahirdar
-        University. I will graduate in 2029 (GC).
-      </p>
+      <dl className="favourites" id="education">
+        <dt>
+          <h1>Educational Current status</h1>
+        </dt>
+        <dd>
+          I am currently a 3rd year Software Engineering student at Bahirdar
+          University. I will graduate in 2029 (GC).
+        </dd>
+      </dl>
 
-      <h3>Favourite Things</h3>
-      <ul>
-        <li>Favourite book: Atomic Habits</li>
-        <li>Favourite hobby: discovering new things</li>
-        <li>Favourite tech tools: GitHub and Git</li>
-      </ul>
+      <h1>Favourite Things</h1>
+      <dl className="favourites">
+        <dt>Favourite book</dt>
+        <dd>Atomic Habits</dd>
+
+        <dt>Favourite hobby</dt>
+        <dd>Discovering new things</dd>
+
+        <dt>Favourite tech tools</dt>
+        <dd>GitHub</dd>
+        <dd>Git</dd>
+      </dl>
     </section>
   );
 }

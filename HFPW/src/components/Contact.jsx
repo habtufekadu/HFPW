@@ -7,9 +7,13 @@ function Contact() {
   const [sent, setSent] = useState(false);
 
   function handleSubmit(e) {
+    // ✅ MUST be the first line:
+    // this stops the browser from doing a native form submit,
+    // which would reload the page and change the URL.
     e.preventDefault();
-    // Version 1: just show a message.
-    // Version 2: this is where you will send the data to PHP.
+
+    // Version 1: just show a message (no backend yet).
+    // Version 2: this is where you will fetch() data to PHP.
     setSent(true);
     setName("");
     setEmail("");
@@ -19,6 +23,7 @@ function Contact() {
   return (
     <section id="contact" className="section">
       <h2>Contact Me</h2>
+
       <form onSubmit={handleSubmit} className="contact-form">
         <label>Name</label>
         <input
