@@ -1,0 +1,92 @@
+.projects-intro {
+  max-width: 750px;
+  margin: 15px 10px 30px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+#projects {
+  height: 1000px;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+.project-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  border-left: 2px solid blue;
+  border-bottom: 2px solid blue;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-number {
+  color: gray;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.project-card h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.project-description {
+  line-height: 1.7;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.project-technologies span {
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-links a {
+  color: blue;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-intro {
+    font-size: 16px;
+  }
+}
