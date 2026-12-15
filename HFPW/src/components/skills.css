@@ -22,10 +22,14 @@
   border-radius: 8px;
   transition: transform 0.2s ease;
   border-left: 2px solid blue;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .skill-card:hover {
   transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .skill-card h2 {
@@ -56,8 +60,10 @@
 .learning-journey {
   margin: 30px 10px;
   padding: 20px;
-  border-left: 2px solid blue;
   line-height: 1.8;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  border-left: 2px solid blue;
 }
 
 .learning-journey h2 {

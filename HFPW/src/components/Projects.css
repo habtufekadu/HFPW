@@ -4,18 +4,21 @@
   font-size: 17px;
   line-height: 1.7;
 }
+
 #projects {
   height: 1000px;
 }
 
 .projects-container {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 25px;
   padding: 10px;
 }
 
 .project-card {
+  flex: 1 1 calc(50% - 25px);
+  box-sizing: border-box;
   border: 1px solid #ccc;
   border-radius: 8px;
   padding: 22px;
@@ -82,8 +85,8 @@
 }
 
 @media (max-width: 650px) {
-  .projects-container {
-    grid-template-columns: 1fr;
+  .project-card {
+    flex-basis: 100%;
   }
 
   .projects-intro {

@@ -9,11 +9,14 @@
   justify-content: center;
   border: 1px solid grey;
   color: gray;
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
   border-radius: 10px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 .about-content:hover {
-  transform: translateY(-2px);
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .profile-pic-wrapper {
@@ -52,9 +55,13 @@
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
   border-radius: 10px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 .info-section:hover {
-  box-shadow: 0 2px 0 3px rgba(79, 70, 229, 0.12);
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 .info-section h2 {
   margin-bottom: 12px;
